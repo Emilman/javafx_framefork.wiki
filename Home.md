@@ -1,7 +1,7 @@
 # Welcome to the javafx_framefork wiki!
 Моя цель - фреймворк для создания насыщенных ria-приложений, используя javaFX и html5/css3/js.
 
-               ## План
+               План
 * Кастомный браузер для отображения html5/css3/js.
 * Работа с базами данных SQLite/MYSQL.
 * Работа с файловой системой.
@@ -22,5 +22,5 @@
      `browser.loadFromPath("/html/main.html");`
 
 Можно подключить css/js из html файла или использовать функции:
-     `browser.loadFromPath("/html/main.html");`
+     `browser.plugCSS("/style/main.css")`
 
