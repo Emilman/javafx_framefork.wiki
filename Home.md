@@ -1,10 +1,11 @@
-# Welcome to the javafx_framefork wiki!
+# Welcome to the javafx marinare wiki!
 Моя цель - фреймворк для создания насыщенных ria-приложений, используя javaFX и html5/css3/js.
 
 ## План
 * Кастомный браузер для отображения html5/css3/js.
 * Работа с базами данных SQLite/MYSQL.
 * Работа с файловой системой.
+* Воспроизведение аудио/видео всех форматов.
 
 
 
