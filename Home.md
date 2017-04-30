@@ -21,6 +21,6 @@
 Загрузка html файла из пакета:
      `browser.loadFromPath("/html/main.html");`
 
-Можно подключить css/js из html файла или использовать функции:
+Можно подключить css из html файла или использовать функции:
      `browser.plugCSS("/style/main.css")`
 
